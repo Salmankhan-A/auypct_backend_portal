@@ -237,7 +237,7 @@ router.post('/submit', upload.fields([
     const buffer = await Packer.toBuffer(doc);
 
     // Email content
-    const appUrl = process.env.APP_URL || 'https://auypct-portal-backend.onrender.com';
+    const appUrl = process.env.APP_URL || 'https://auypct-backend-portal.onrender.com/';
     const currentDateTime = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' });
 
     const applicantHtmlTable = `
